@@ -52,3 +52,8 @@ NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x2acd3c2b37f0
 |------------------------|---------------------------------------------------------|
 | Packages               | `ggplot2`                                               |
 
+* **Output:**
+
+ING            |  PORT
+:-------------------------:|:-------------------------:
+| ![](https://github.com/labbces/SplicingLandscapeGrasses/blob/metadata/images/1_TotalSRADatasets_ING.png) | ![](https://github.com/labbces/SplicingLandscapeGrasses/blob/metadata/images/1_TotalSRADatasets_PORT.png)
