@@ -41,3 +41,14 @@ python3 "/home/LandscapeSplicingGrasses/SplicingLandscapeGrasses/metadata/get_me
 ```
 NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x2acd3c2b37f0>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution'))
 ```
+
+
+## [metadata_plots.R](https://github.com/labbces/SplicingLandscapeGrasses/blob/metadata/metadata/metadata_plots.R)
+[metadata_plots.R](https://github.com/labbces/SplicingLandscapeGrasses/blob/metadata/metadata/metadata_plots.R)
+
+* **Requirements:**
+
+| Category               | Requirements                                            |
+|------------------------|---------------------------------------------------------|
+| Packages               | `ggplot2`                                               |
+
