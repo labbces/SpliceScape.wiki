@@ -1,5 +1,9 @@
 
 # Filtered reads processing
+Reads processing refers to 1) Downloading reads; 2) Checking integrity of downloaded reads; 3) Cleaning downloaded sequences with BBDuK. All these processes are organized in a Nextflow script called [reads_processing.nf](https://github.com/labbces/SplicingLandscapeGrasses/blob/reads_processing/reads_processing/reads_processing.nf). To execute this script, you will need the SRR identifiers for the reads and the specification of several variables detailed below. The final output of this process is a set of cleaned reads."
+
+# INSERT NECESSARY VARIABLES HERE
+
 ## [reads_processing.nf](https://github.com/labbces/SplicingLandscapeGrasses/blob/reads_processing/reads_processing/reads_processing.nf)
 The [reads_processing.nf](https://github.com/labbces/SplicingLandscapeGrasses/blob/reads_processing/reads_processing/reads_processing.nf) Nextflow script is designed to automate the process of downloading and cleaning RNAseq reads. The script performs two main tasks (currently, one): downloading RNAseq reads (fastq.gz files) for specified SRA accessions and cleaning reads with [BBDuk](https://jgi.doe.gov/data-and-tools/software-tools/bbtools/bb-tools-user-guide/bbduk-guide/).
 
