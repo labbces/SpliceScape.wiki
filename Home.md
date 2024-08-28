@@ -7,9 +7,14 @@ With the increasing generation of RNAseq data, splicing analyses have become fea
 Click on project steps bellow to see its details.
 ```mermaid
 
+
 flowchart TD
     A(<a href="https://github.com/labbces/SplicingLandscapeGrasses/wiki/SRR-metadata-DB-construction">SRR metadata DB construction</a>) --> B(<a href="https://github.com/labbces/SplicingLandscapeGrasses/wiki/Filter-SRRs">Filter SRRs</a>)
     B(<a href="https://github.com/labbces/SplicingLandscapeGrasses/wiki/Filter-SRRs">Filter SRRs</a>) --> C(<a href="https://github.com/labbces/SplicingLandscapeGrasses/wiki/reads-processing">reads processing</a>)
+    C(<a href="https://github.com/labbces/SplicingLandscapeGrasses/wiki/reads-processing">reads processing</a>) --> D(<a href="https://github.com/labbces/SplicingLandscapeGrasses/wiki/VAST-Tools">vast-tools</a>)
+        C(<a href="https://github.com/labbces/SplicingLandscapeGrasses/wiki/reads-processing">reads processing</a>) --> E(<a href="https://github.com/labbces/SplicingLandscapeGrasses/wiki/SplAdder">SplAdder</a>)
+
+
 
 
 
