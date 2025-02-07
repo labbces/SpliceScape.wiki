@@ -60,39 +60,5 @@ Part of this script is based on [nf-core bbmap_bbduk module](https://nf-co.re/mo
 
 ***
 
-## [download_from_json.py](https://github.com/labbces/SplicingLandscapeGrasses/blob/reads_processing/reads_processing/bin/download_from_json.py)
-The [download_from_json.py](https://github.com/labbces/SplicingLandscapeGrasses/blob/reads_processing/reads_processing/bin/download_from_json.py) Python script downloads FASTQ files from URLs specified in a JSON file. It verifies the integrity of each downloaded file by checking its MD5 checksum against expected values. The script handles retries for failed downloads and logs any SRA accessions with download issues to a file named failed2download.txt. It can be run with optional verbosity for detailed status messages.
-
-* **Requirements:**
-
-| Category               | Requirements                                            |
-|------------------------|---------------------------------------------------------|
-| **Software**           | Python 3                                               |
-| **Python Libraries**   | `json`, `argparse`, `os`, `subprocess` (included in the Python standard library) |
-| **Dependencies**       | `wget` (for downloading files), `md5sum` (for checksum verification) |
-| **Input**              | JSON file with FTP links and MD5 checksums, optional SRA accession |
-| **Output**             | FASTQ files and `failed2download.txt` log file          |
-
-
-* **Arguments:**
-
-| Argument          | Function                                                                 | Required | Example          |
-|-------------------|--------------------------------------------------------------------------|----------|------------------|
-| `--json`          | Path to the JSON file containing FTP links and MD5 checksums for FASTQ files. | Yes      | `ffq_output.json` |
-| `--sra`           | Optional SRA accession. If not provided, it will be extracted from the JSON file. | No       | `SRR1156953`     |
-| `--verbose`       | Optional flag to enable detailed status messages during the download process. | No       | (no argument)    |
-
-* **Run example:**
-
-```
-python3 download_from_json.py --json ffq_output.json --sra "SRR1156953" --verbose
-```
-
-### Errors
-```
-```
-
-### Acknowledgment
-This script is based on the work developed in [nextflow_practice](https://github.com/SantosRAC/nextflow_practice).
 
 
