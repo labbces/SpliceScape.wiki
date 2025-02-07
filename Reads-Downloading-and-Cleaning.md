@@ -1,4 +1,3 @@
-# **Downloading Reads**  
 
 The **Downloading Reads** step is part of the initial stages of the pipeline, responsible for retrieving sequencing data from public repositories. This stage ensures that raw reads are correctly obtained and prepared for downstream processing. The pipeline follows a structured approach:  
 
