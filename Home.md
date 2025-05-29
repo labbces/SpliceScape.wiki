@@ -4,21 +4,23 @@ With the increasing generation of RNAseq data, splicing analyses have become fea
 
 ***
 ## Project overview
-Click on project steps bellow to see its details.
+👆 Click on project steps bellow to see its details.
+
+
 ```mermaid
-
-
 flowchart TD
-    A(<a href="https://github.com/labbces/SplicingLandscapeGrasses/wiki/SRR-metadata-DB-construction">SRR metadata DB construction</a>) --> B(<a href="https://github.com/labbces/SplicingLandscapeGrasses/wiki/Filter-SRRs">Filter SRRs</a>)
-    B --> C(<a href="https://github.com/labbces/SplicingLandscapeGrasses/wiki/reads-processing">Reads processing</a>)
-    C --> D(Downloading reads)
-    D --> E(Mapping)
-    I(MAJIQ Parser) <--> H 
-    E --> F(<a href="https://github.com/labbces/SplicingLandscapeGrasses/wiki/MAJIQ">MAJIQ</a>)
-    E --> G(<a href="https://github.com/labbces/SplicingLandscapeGrasses/wiki/SGSeq">SGSeq</a>)
+    A(<a href="https://github.com/labbces/SpliceScape/wiki/1.-SRR-metadata-DB-construction">SRR metadata DB construction</a>) --> B(<a href="https://github.com/labbces/SpliceScape/wiki/2.-Filter-SRRs">Filter SRRs</a>)
+    B --> C(<a href="https://github.com/labbces/SpliceScape/wiki/3.-Reads-Processing">Reads processing</a>)
+    C --> D(<a href="https://github.com/labbces/SpliceScape/wiki/3.-Reads-Processing">Downloading reads</a>)
+    D --> E(<a href="https://github.com/labbces/SpliceScape/wiki/3.-Reads-Processing">Cleaning - BBDuK</a>)
+    I(<a href="https://github.com/labbces/SpliceScape/wiki/3.4-Splicing-analysis-tools-%E2%80%90-Parser">MAJIQ Parser</a>) <--> H 
+    X(<a href="https://github.com/labbces/SpliceScape/wiki/3.2-Reads-Mapping">Genome Generate - STARr</a>) --> M
+    E --> M(<a href="https://github.com/labbces/SpliceScape/wiki/3.2-Reads-Mapping">Mapping - STARr</a>)
+    M --> F(<a href="https://github.com/labbces/SpliceScape/wiki/3.3-Splicing-Analysis">MAJIQ</a>)
+    M --> G(<a href="https://github.com/labbces/SpliceScape/wiki/3.3-Splicing-Analysis">SGSeq</a>)
     F --> H(Merging outputs)
     G --> H
-    J(SGSeq Parser) <--> H
+    J(<a href="https://github.com/labbces/SpliceScape/wiki/3.4-Splicing-analysis-tools-%E2%80%90-Parser">SGSeq Parser</a>) <--> H
     H --> K(Final tables) 
     A --> K
 
